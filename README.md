@@ -1,241 +1,104 @@
-<h1 align="center">Hi, I'm Gowri Arun 👋🏽</h1>
+# Hi, I'm Gowri Arun 👋🏽
 
-<p align="center">
-  <b>Applied Machine Learning · AI Systems · Software Engineering</b>
-</p>
+**AI Systems Engineering · Applied AI · Research**
 
-<p align="center">
-  Computer Science @ IIIT Kottayam · working across adaptive AI, cybersecurity ML, computer vision, and retrieval systems.
-</p>
+I like building AI systems that learn from feedback, reason over evidence, and hold up when things get messy.
 
-<p align="center">
-  <a href="https://gowri-arun-portfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-FF7139?style=for-the-badge&logo=firefox-browser&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/gowri-arun-/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:gowriarun2006@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+🎓 Third-year B.Tech CSE @ IIIT Kottayam  
+🌱 Seeking **Summer 2027 AI/ML internships**
+
+[Portfolio](https://gowri-arun-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/gowri-arun-/) · [Email](mailto:gowriarun2006@gmail.com)
 
 ---
 
-## 👩🏽‍💻 About Me
+## A little about me
 
-I'm a third-year Computer Science student at **IIIT Kottayam**, primarily interested in **applied machine learning and the systems around it**.
+I'm interested in **adaptive AI, reliable LLM systems, cybersecurity, and computer vision**.
 
-My recent work spans fairly different problem domains, but usually involves more than training a model in isolation:
+I enjoy working across the research-to-engineering spectrum: understanding why a method works, implementing it, exploring its limitations, and building something useful from it.
 
-* 🧠 **Adaptive AI** — persistent user models, outcome tracking, reflection/memory, and feedback-driven personalization
-* 🛡️ **Cybersecurity ML** — passive traffic analysis, behavioural feature engineering, class imbalance, and intrusion detection
-* 👁️ **Computer Vision** — visible–infrared person re-identification and image deepfake classification
-* 🛰️ **Retrieval Systems** — knowledge graphs, vector retrieval, and RAG over scientific data
-* ⚙️ **ML Systems** — inference APIs, persistence layers, data pipelines, testing, and frontend integration
+## 🚀 Featured engineering
 
-I particularly enjoy projects where I can work across both the **experimental and engineering sides of ML** — from designing features or evaluating model behaviour to building the backend and infrastructure needed to turn the result into a working system.
+### 🧠 [NeuroBridge](https://github.com/Civora-Forge/NeuroBridge)
+**Closed-loop behavioral adaptation · Runner-Up, Girlathon 2026**
 
----
+Engineered an intervention-learning subsystem that converts structured user outcomes into deterministic reflections, confidence-gated memory, and future personalization hints. Built lifecycle transitions, safety validation, and local-first/Supabase persistence.
 
-## 🚀 Selected Projects
+**Flow:** Intervention → Outcome → Reflection → Evidence-backed adaptation
 
-| Project                | What I worked on                                                                                                                                                       | Link                                                              |
-| ---------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------- |
-| 🧠 **NeuroBridge**     | Built the **support + learning layer** behind its adaptive loop — persistence, reflection/memory, outcome tracking, and user-specific adaptation across support tools. | [Repository](https://github.com/Civora-Forge/NeuroBridge)         |
-| 🛰️ **Astra-Q**        | Worked on the **backend retrieval architecture**, combining Neo4j knowledge graphs with RAG and vector search to ground queries over ISRO MOSDAC workflows.            | [Repository](https://github.com/Gowri-Arun/Astra_Q_Backend_fork)  |
-| 🛡️ **Aegis**          | Building the **traffic → features** side of passive threat detection: attack simulation and behavioural feature engineering for ML over mirrored network traffic.      | Private repository                                                |
-| 🛡️ **Vanta AI**       | Built the **deepfake detection pipeline end-to-end** — React image handling → FastAPI → SigLIP/PyTorch inference → confidence results.                                 | [Repository](https://github.com/AnitaGeorge404/VantaAI)           |
-| 👁️ **ST-HF VVI-ReID** | Researching **visible ↔ infrared person Re-ID**, working on cross-modal representations and evaluating retrieval with mAP and Rank-1.                                  | [Repository](https://github.com/Gowri-Arun/ST-HF-VVI-ReID)        |
-| 🔬 **ToN-IoT IDS**     | Explored **rare-class intrusion detection** under severe class imbalance using imbalance-aware sampling and ML for minority-attack detection.                          | [Repository](https://github.com/Gowri-Arun/ToN-IoT-rareclass-IDS) |
+`React` `JavaScript` `Supabase` `PostgreSQL`
 
-### 🧠 NeuroBridge — Adaptive Neuro-Inclusive Support Platform
+### 🛰️ [Astra-Q](https://github.com/Gowri-Arun/Astra_Q_Backend)
+**Resilient hybrid RAG + knowledge-graph intelligence**
 
-NeuroBridge is a neuro-inclusive support platform with a **closed adaptive loop** for learning which interventions work better for an individual over time.
+Developed foundational backend and retrieval infrastructure for an ISRO MOSDAC satellite-data assistant. Combined Neo4j/Cypher graph querying with FAISS semantic retrieval, deterministic intent routing, Gemini synthesis, and Firebase conversation persistence.
 
-My work focuses on the **support and learning layer**: intervention lifecycle tracking, outcome capture, reflection and memory, persistent user-specific evidence, and adaptation of future recommendations.
+**Flow:** Query → Intent routing → Graph / Vector retrieval → Response
 
-Built persistence and learning workflows around **Task Breakdown** and **Focus Sessions**. For example, Focus Sessions can learn preferred session duration from completion and abandonment history, while Task Breakdown can adapt future plan size from previous completion behaviour.
+`Python` `FastAPI` `Neo4j` `FAISS` `FastEmbed` `Gemini` `Firebase` `Docker`
 
-```text id="yhl88n"
-Context → Support → Observe → Learn → Adapt
-```
+### 📚 LazyLift
+**Evidence-grounded document intelligence & scheduling**
 
-The persistence layer uses **Supabase/PostgreSQL with row-level security**, with repository abstractions and local fallback paths for support evidence and memory.
+Contributed to a full-stack system that transforms syllabi, past papers, and slides into source-traceable exam questions, topic priorities, and conflict-aware study schedules.
 
-🏆 **Runner-Up — Girlathon 2026**
+Built components across parsing, scheduling, regression testing, deployment diagnostics, and content-addressed PowerPoint rendering. The workflow retains deterministic fallbacks when Gemini is unavailable.
 
-`React` `Supabase` `PostgreSQL` `Adaptive Systems` `RLS` `Testing`
+`TypeScript` `React` `Express` `Gemini` `SQLite` `Docker`
+
+### 📊 [Veridian AI](https://github.com/Gowri-Arun/veridianAI_v2)
+**Constrained natural-language analytics**
+
+Built a typed semantic registry, deterministic query planner, parameterized SQL compiler, and read-only DuckDB execution layer. Implemented BM25 retrieval and an interface exposing the parse → plan → SQL → execution trace.
+
+`Python` `FastAPI` `DuckDB` `BM25` `Streamlit`
 
 ---
 
-### 🛰️ Astra-Q — Knowledge Graph + RAG Assistant
+## 🔬 Research & experiments
 
-Astra-Q is a knowledge-grounded assistant for **ISRO MOSDAC scientific-data workflows**, combining graph-based knowledge representation with retrieval-augmented generation.
+### [JANUS](https://github.com/GradienttAscent/JANUS)
+**Provenance-aware compatibility analysis for evolving Python APIs**
 
-Worked on the backend retrieval architecture using **Neo4j and Cypher** for structured relationships and **FAISS/LangChain** for vector retrieval, integrating retrieved context with Gemini for grounded responses.
+Built the AST-based static compatibility core and contributed to structural callable resolution and retrieval-safety evaluation. JANUS checks whether historical Python calls remain compatible as APIs evolve, using Git provenance and signature-binding analysis to distinguish usable code from outdated examples.
 
-The system combines structured graph traversal with semantic retrieval rather than relying solely on unconstrained LLM generation.
+`Python` `AST` `Git Mining` `BM25` `PyTorch`
 
-`Python` `Neo4j` `Cypher` `LangChain` `FAISS` `Gemini` `RAG`
+### [ST-HF-VVI-ReID](https://github.com/Gowri-Arun/ST-HF-VVI-ReID)
+**Spectral deep learning for visible-infrared video re-identification**
 
----
+Contributed to a PyTorch research pipeline combining 3D FFT high-pass filtering, dual ResNet-50 feature streams, cross-stream attention, and cross-modal metric learning. Explored adaptive spectral filtering for matching identities across visible and infrared video.
 
-### 🛡️ Aegis — Passive AI/ML Network Threat Detection
-
-Aegis is a passive network-security pipeline designed to detect suspicious behaviour from **mirrored network traffic without active probing or mitigation**.
-
-My work covers attack simulation and the **traffic feature-engineering pipeline**. I implemented traffic generation for **SYN floods, UDP floods, port scans, and DNS-based threats**, then derived behavioural features for downstream detection.
-
-Features include **packet and byte rates, fan-in/fan-out, unique destination counts, inter-arrival-time statistics, connection frequency, source-IP entropy, and periodicity**.
-
-```text id="8u6tmr"
-Mirrored Traffic → Passive Capture → Behavioural Features → ML Detection
-```
-
-The wider architecture uses **Zeek for network telemetry, Kafka for streaming, and Docker for the isolated traffic lab**.
-
-`Python` `Zeek` `Kafka` `Docker` `Network Security` `Feature Engineering` `ML`
+`Python` `PyTorch` `Computer Vision` `3D FFT`
 
 ---
 
-### 🛡️ Vanta AI — Digital Safety Platform for Women
+## 🧩 Other work
 
-Vanta AI is a digital-safety platform addressing image-based abuse through detection, legal guidance, reporting, and support tools.
+| Project | Focus |
+|---|---|
+| **Vanta AI** | Deepfake detection and legal-support prototype · Runner-Up, Girlathon 2025 |
+| **Aegis** | Network-threat detection using Zeek, Kafka, and Docker |
+| **ToN-IoT Rare-Class IDS** | Minority-attack detection using KMeansSMOTE and tree-based ML |
 
-I built the **image deepfake-classification prototype end-to-end**. The React frontend handles drag-and-drop image selection, local previews, loading/error state, multipart upload, and result rendering.
+## 🛠️ Tools I use
 
-On the backend, I implemented a **FastAPI inference endpoint** that converts uploaded images to RGB, preprocesses them with a Hugging Face image processor, runs a **SigLIP image-classification model with PyTorch**, applies softmax to the logits, and returns the classification and confidence score.
+**Languages:** Python · TypeScript · JavaScript · C++ · SQL
 
-I also implemented the project's **browser-based legal Q&A interface** and **FIR draft generator**, including validation, generated previews, editing/reset flows, and browser-based text export.
+**AI / Retrieval:** PyTorch · scikit-learn · LLM APIs · FAISS · BM25 · LangChain · Neo4j/Cypher
 
-🏆 **Runner-Up — Girlathon 2025**
+**Backend / Data:** FastAPI · Express · DuckDB · SQLite · PostgreSQL · Supabase · Firebase
 
-`React` `FastAPI` `PyTorch` `Hugging Face Transformers` `SigLIP` `Pillow` `Fetch API`
+**Frontend / Infrastructure:** React · Streamlit · Docker · GitHub Actions · Vercel · Render
 
----
+## 🌱 Currently exploring
 
-### 👁️ ST-HF VVI-ReID — Visible–Infrared Person Re-Identification
-
-Research project on **video-based visible–infrared person re-identification**, where identity has to be preserved across cameras operating in substantially different visual modalities.
-
-The work focuses on **cross-modal representation learning** for matching visible and infrared observations of the same identity despite the modality gap.
-
-Performance is evaluated using standard person-ReID retrieval metrics including **mean Average Precision (mAP) and Rank-1 accuracy**.
-
-`PyTorch` `ResNet-50` `Computer Vision` `Deep Learning` `Person Re-ID`
+- **Adaptive intelligence:** Persistent user state, feedback-driven interventions, and evidence-based personalization.
+- **Reliable AI:** Retrieval provenance, grounded responses, safe fallbacks, and meaningful evaluation.
+- **Applied ML research:** Cross-modal vision, rare-class learning, and leakage-aware experiments.
 
 ---
 
-### 🔬 ToN-IoT IDS — Rare-Class Intrusion Detection
+**Open to Summer 2027 AI/ML internships and research collaborations.**
 
-Intrusion-detection research focused on **rare attack detection under severe class imbalance** in IoT network traffic.
-
-The central problem is minority-class performance: aggregate accuracy can remain high while rare attacks are poorly detected.
-
-Experimented with **KMeansSMOTE and tree-based models including LightGBM and XGBoost** to improve minority-attack detection under the imbalanced ToN-IoT distribution.
-
-`LightGBM` `XGBoost` `KMeansSMOTE` `scikit-learn` `Cybersecurity ML`
-
----
-
-## 🧰 Tech Stack
-
-### Languages
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white" />
-</p>
-
-### Machine Learning & AI
-
-<p>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/XGBoost-EB5B28?style=flat" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=chainlink&logoColor=white" />
-  <img src="https://img.shields.io/badge/FAISS-111827?style=flat&logo=meta&logoColor=white" />
-</p>
-
-### Backend & Data
-
-<p>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white" />
-  <img src="https://img.shields.io/badge/Neo4j-4581C3?style=flat&logo=neo4j&logoColor=white" />
-  <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat&logo=duckdb&logoColor=black" />
-</p>
-
-### Frontend & Infrastructure
-
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat&logo=apachekafka&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" />
-</p>
-
----
-
-## 🔭 Current Focus
-
-I'm currently interested in:
-
-* **Adaptive AI** — persistent user modelling, outcome-driven personalization, and feedback loops
-* **Cybersecurity ML** — passive traffic analysis, behavioural feature engineering, imbalanced classification, and explainability
-* **Computer Vision** — cross-modal representation learning and person re-identification
-* **ML Experimentation** — ablation studies, leakage-aware evaluation, reproducibility, and robust validation
-* **AI Systems Engineering** — inference pipelines, retrieval infrastructure, APIs, persistence, testing, and deployment
-
----
-
-## 📊 GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Gowri-Arun&show_icons=true&theme=github_dark&hide_border=true&card_width=480" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gowri-Arun&layout=compact&theme=github_dark&hide_border=true&card_width=480" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Gowri-Arun&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
-## 📈 Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Gowri-Arun&bg_color=0d1117&color=58a6ff&line=7ee787&point=f78166&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph" />
-</p>
-
----
-
-## 🤝 Connect
-
-<p align="center">
-  <a href="https://gowri-arun-portfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-FF7139?style=for-the-badge&logo=firefox-browser&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/gowri-arun-/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:gowriarun2006@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
-</p>
+[Email me](mailto:gowriarun2006@gmail.com) · [Connect on LinkedIn](https://www.linkedin.com/in/gowri-arun-/)
