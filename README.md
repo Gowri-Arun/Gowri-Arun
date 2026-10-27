@@ -7,7 +7,7 @@ I like building AI systems that learn from feedback, reason over evidence, and h
 🎓 Third-year B.Tech CSE @ IIIT Kottayam  
 🌱 Seeking **Summer 2027 AI/ML internships**
 
-[Portfolio](https://gowri-arun-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/gowri-arun-/) · [Email](mailto:gowriarun2006@gmail.com)
+[Portfolio](https://gowriii-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/gowri-arun-/) · [Email](mailto:gowriarun2006@gmail.com)
 
 ---
 
