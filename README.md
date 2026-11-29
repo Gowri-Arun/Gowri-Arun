@@ -16,7 +16,9 @@ My interests lie at the intersection of machine learning research, backend engin
 
 ## Featured Engineering
 
-### 🛰️ [AstraQ](https://github.com/Gowri-Arun/Astra_Q_Backend)
+### 🛰️ AstraQ
+
+[Code](https://github.com/Gowri-Arun/Astra_Q_Backend) · [Live Demo](https://astraq-am.onrender.com)
 
 **Hybrid retrieval · LLM evaluation · Knowledge-grounded intelligence**
 
@@ -31,7 +33,9 @@ Developed backend and retrieval infrastructure for an ISRO MOSDAC satellite-data
 
 `Python` `FastAPI` `Neo4j` `FAISS` `BM25` `Gemini` `Firebase` `Docker`
 
-### 🧠 [NeuroBridge](https://github.com/Civora-Forge/NeuroBridge)
+### 🧠 NeuroBridge
+
+[Code](https://github.com/Civora-Forge/NeuroBridge) · [Live Demo](https://neuro-bridge-4339e.web.app/)
 
 **Adaptive AI · Persistent memory · Feedback-driven personalization**
 
@@ -46,7 +50,9 @@ Engineered a closed-loop intervention-learning subsystem that converts structure
 
 `JavaScript` `React` `Supabase` `PostgreSQL`
 
-### 📊 [Veridian AI](https://github.com/Gowri-Arun/veridianAI_v2)
+### 📊 Veridian AI
+
+[Code](https://github.com/Gowri-Arun/veridianAI_v2)
 
 **Constrained natural-language analytics · Transparent execution**
 
@@ -60,7 +66,9 @@ Built a natural-language analytics system that translates user intent into valid
 
 `Python` `FastAPI` `DuckDB` `BM25` `Streamlit`
 
-### 🌕 [LUMEN](https://lumen.dhack.in/)
+### 🌕 LUMEN
+
+[Live Demo](https://lumen.dhack.in/)
 
 **Scientific computing · Numerical validation · Performance engineering**
 
@@ -73,7 +81,9 @@ Contributed scientific computation and validation infrastructure to a lunar illu
 
 `Python` `NumPy` `SPICE` `Scientific Computing` `GitHub Actions`
 
-### 📚 [LazyLift](https://github.com/GradienttAscent/ll) · [Live](https://ll-three-gilt.vercel.app/)
+### 📚 LazyLift
+
+[Code](https://github.com/GradienttAscent/ll) · [Live Demo](https://ll-three-gilt.vercel.app/)
 
 **Evidence-grounded document intelligence · Full-stack engineering**
 
@@ -93,7 +103,9 @@ Contributed to a study-planning platform that transforms academic documents into
 
 *May – July 2026*
 
-#### [ST-HF-VVI-ReID](https://github.com/Gowri-Arun/ST-HF-VVI-ReID)
+#### ST-HF-VVI-ReID
+
+[Code](https://github.com/Gowri-Arun/ST-HF-VVI-ReID)
 
 **Spectral deep learning for visible-infrared video person re-identification**
 
@@ -115,7 +127,9 @@ Contributed to a study-planning platform that transforms academic documents into
 
 `Python` `Scikit-learn` `Deep Learning` `Cybersecurity`
 
-### [JANUS](https://github.com/GradienttAscent/JANUS)
+### JANUS
+
+[Code](https://github.com/GradienttAscent/JANUS)
 
 **Provenance-aware compatibility analysis for evolving Python APIs**
 
@@ -129,11 +143,11 @@ JANUS uses Git provenance and signature-binding analysis to distinguish compatib
 
 ## Other Engineering Work
 
-| Project | Focus |
-|---|---|
-| **Aegis** | Network intrusion detection, Zeek traffic analysis, feature engineering, and SHAP-based explanations |
-| **Vanta AI** | Deepfake detection and legal-support prototype |
-| **ToN-IoT Rare-Class IDS** | Minority-attack detection using KMeansSMOTE and tree-based learning |
+| Project | Focus | Links |
+|---|---|---|
+| **Aegis** | Network intrusion detection, Zeek traffic analysis, feature engineering, and SHAP-based explanations | Private repository |
+| **Vanta AI** | Deepfake detection and legal-support prototype | [Code](https://github.com/AnitaGeorge404/VantaAI) · [Live Demo](https://vanta-ai-eight.vercel.app/) |
+| **ToN-IoT Rare-Class IDS** | Minority-attack detection using KMeansSMOTE and tree-based learning | [Code](https://github.com/Gowri-Arun/ToN-IoT-rareclass-IDS) |
 
 ---
 
