@@ -68,7 +68,7 @@ Built a natural-language analytics system that translates user intent into valid
 
 ### 🌕 LUMEN
 
-[Live Demo](https://lumen.dhack.in/)
+[Code](https://github.com/D-Hack1/Lumen) · [Live Demo](https://lumen.dhack.in/)
 
 **Scientific computing · Numerical validation · Performance engineering**
 
@@ -145,7 +145,7 @@ JANUS uses Git provenance and signature-binding analysis to distinguish compatib
 
 | Project | Focus | Links |
 |---|---|---|
-| **Aegis** | Network intrusion detection, Zeek traffic analysis, feature engineering, and SHAP-based explanations | Private repository |
+| **Aegis** | Network intrusion detection, Zeek traffic analysis, feature engineering, and SHAP-based explanations | [Code](https://github.com/D-Hack1/Aegis) |
 | **Vanta AI** | Deepfake detection and legal-support prototype | [Code](https://github.com/AnitaGeorge404/VantaAI) · [Live Demo](https://vanta-ai-eight.vercel.app/) |
 | **ToN-IoT Rare-Class IDS** | Minority-attack detection using KMeansSMOTE and tree-based learning | [Code](https://github.com/Gowri-Arun/ToN-IoT-rareclass-IDS) |
 
