@@ -85,18 +85,6 @@ Contributed to a study-planning platform that transforms academic documents into
 
 `TypeScript` `React` `Node.js` `Express` `SQLite` `Gemini` `Docker`
 
-### 🔐 [SafeKeep](https://github.com/Gowri-Arun/SafeKeep)
-
-**Secure backend architecture · Data isolation · API reliability**
-
-Built authenticated REST APIs for a cross-platform document organization system.
-
-- Implemented token-derived ownership, user-scoped queries, PostgreSQL row-level security policies, and hierarchical integrity constraints.
-- Validated API guards across 22,500 synthetic requests, rejecting 13,500 invalid or unauthenticated requests before mocked persistence.
-- Verified controlled HTTP 503 responses for 4,500 injected storage failures.
-
-`TypeScript` `Node.js` `Fastify` `PostgreSQL` `Supabase`
-
 ---
 
 ## Research & Experiments
@@ -127,14 +115,6 @@ Built authenticated REST APIs for a cross-platform document organization system.
 
 `Python` `Scikit-learn` `Deep Learning` `Cybersecurity`
 
-### Publication
-
-**Hybrid Feature Engineering and Class Imbalance Techniques for Network Intrusion Detection**
-
-International Conference on Information and Communication Technology for Competitive Strategies (ICTCS-2026).
-
-Co-author · Accepted · Publication pending
-
 ### [JANUS](https://github.com/GradienttAscent/JANUS)
 
 **Provenance-aware compatibility analysis for evolving Python APIs**
@@ -154,15 +134,6 @@ JANUS uses Git provenance and signature-binding analysis to distinguish compatib
 | **Aegis** | Network intrusion detection, Zeek traffic analysis, feature engineering, and SHAP-based explanations |
 | **Vanta AI** | Deepfake detection and legal-support prototype |
 | **ToN-IoT Rare-Class IDS** | Minority-attack detection using KMeansSMOTE and tree-based learning |
-
----
-
-## Recognition
-
-- Shortlisted — Google Startup Buildathon 2026, Kochi
-- Top 10 — NMIT Hacks 2026
-- First Runner-Up — Girlathon 2024 & 2025
-- Top 10 — She Builds Tech 2.0
 
 ---
 
