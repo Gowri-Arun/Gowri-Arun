@@ -33,6 +33,34 @@ Developed backend and retrieval infrastructure for an ISRO MOSDAC satellite-data
 
 `Python` `FastAPI` `Neo4j` `FAISS` `BM25` `Gemini` `Firebase` `Docker`
 
+### 🔍 JANUS
+
+[Code](https://github.com/GradienttAscent/JANUS)
+
+**Compatibility-aware Code RAG · Static analysis · Retrieval safety**
+
+Built static compatibility and retrieval-gating infrastructure for a research prototype that identifies outdated Python API usage in retrieved code context using Git provenance and AST-based signature binding.
+
+- Implemented Python-style argument binding to filter incompatible historical calls while preserving compatible examples.
+- Developed structural lineage analysis for API moves, aliases, wrappers, and re-exports.
+- Added exact-target retrieval validation, conservative abstention, and evaluation leakage-prevention tests.
+- Contributed to a research pipeline spanning 9 repositories, 15,387 Git commits, 700 API evolution events, and 2,269 historical usages.
+
+**Recorded experimental results:**
+
+| Metric | Result |
+|---|---:|
+| Harmful retrieval targets removed | 94.74% (36/38) |
+| Useful retrieval targets retained | 100% (26/26) |
+| Structural resolution coverage | 95.09% (1,260/1,325) |
+| Targeted tests | 24/24 passed |
+
+*Retrieval results are scoped to audited target slots within exact-API candidate pools. Structural resolution coverage is not classification accuracy.*
+
+**Architecture:** Git history → AST analysis → Provenance-aware corpus → Retrieval → Static compatibility gate → Filtered context
+
+`Python` `AST` `Git Mining` `Static Analysis` `BM25` `PyTorch` `Code RAG`
+
 ### 🧠 NeuroBridge
 
 [Code](https://github.com/Civora-Forge/NeuroBridge) · [Live Demo](https://neuro-bridge-4339e.web.app/)
@@ -127,18 +155,6 @@ Contributed to a study-planning platform that transforms academic documents into
 
 `Python` `Scikit-learn` `Deep Learning` `Cybersecurity`
 
-### JANUS
-
-[Code](https://github.com/GradienttAscent/JANUS)
-
-**Provenance-aware compatibility analysis for evolving Python APIs**
-
-Built the AST-based static compatibility core and contributed to structural callable resolution and retrieval-safety evaluation.
-
-JANUS uses Git provenance and signature-binding analysis to distinguish compatible historical code examples from outdated API usage.
-
-`Python` `AST` `Git Mining` `BM25` `PyTorch`
-
 ---
 
 ## Other Engineering Work
@@ -158,6 +174,7 @@ JANUS uses Git provenance and signature-binding analysis to distinguish compatib
 | Languages | Python, TypeScript, JavaScript, C++, SQL |
 | AI & Machine Learning | PyTorch, scikit-learn, NumPy, XGBoost, LLM APIs |
 | Retrieval & Knowledge Systems | FAISS, BM25, LangChain, Neo4j, Cypher |
+| Static Analysis & Provenance | Python AST, Signature Binding, Git Mining |
 | Backend Engineering | FastAPI, Node.js, Express, Fastify, REST APIs |
 | Data Systems | PostgreSQL, DuckDB, SQLite, Supabase, Firebase |
 | Frontend | React, Streamlit, HTML, CSS |
@@ -168,6 +185,7 @@ JANUS uses Git provenance and signature-binding analysis to distinguish compatib
 ## Research Interests
 
 - **Reliable LLM systems:** Retrieval evaluation, evidence grounding, context isolation, failure analysis, and deterministic fallbacks.
+- **Code intelligence:** Compatibility-aware retrieval, temporal provenance, static analysis, and reliable coding assistants.
 - **Adaptive intelligence:** Persistent memory, feedback-driven learning, confidence thresholds, and evidence-backed personalization.
 - **Agentic AI:** Agent evaluation, tool-use reliability, memory and state management, and controllable execution.
 - **Applied ML research:** Cross-modal representation learning, rare-class detection, and reproducible experimentation.
