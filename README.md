@@ -10,7 +10,7 @@ My interests lie at the intersection of machine learning research, backend engin
 🔬 Research experience @ NIT Tiruchirappalli  
 🌱 Open to remote AI/ML and Software Engineering internships, Summer 2027 opportunities, and research collaborations.
 
-[Portfolio](https://gowriii-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/gowri-arun-/) · [Email](mailto:gowriarun2006@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/gowri-arun-/) · [Email](mailto:gowriarun2006@gmail.com)
 
 ---
 
@@ -196,4 +196,4 @@ I am particularly interested in building AI systems whose behavior can be evalua
 
 **Open to AI/ML and Software Engineering internships, research collaborations, and meaningful open-source contributions.**
 
-[Email](mailto:gowriarun2006@gmail.com) · [LinkedIn](https://www.linkedin.com/in/gowri-arun-/) · [Portfolio](https://gowriii-portfolio.vercel.app/)
+[Email](mailto:gowriarun2006@gmail.com) · [LinkedIn](https://www.linkedin.com/in/gowri-arun-/) 
