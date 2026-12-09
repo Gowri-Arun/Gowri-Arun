@@ -81,6 +81,4 @@ Network intrusion detection, class imbalance and rare-class learning. Achieved *
 
 Currently interested in reliable AI agents, code intelligence and adaptive AI.
 
-I also have hobbies outside of staring at a terminal. Allegedly.
-
 [Email](mailto:gowriarun2006@gmail.com) · [LinkedIn](https://www.linkedin.com/in/gowri-arun-/)
